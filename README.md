@@ -1,71 +1,103 @@
-<!--
-**azlinaaaa/azlinaaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Norazlina Mohd Shariff 👋
 
-Here are some ideas to get you started:
+### Data Analyst | Business Intelligence | Reporting Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science graduate specialising in Data Science
+from Universiti Malaysia Sabah (UMS).
 
-# Hi, I'm Norazlina 👋
+I have professional experience in graduate employability
+analytics, data validation, dashboard development and
+reporting automation.
 
-Data Science & Analytics student passionate about turning data into meaningful insights through analytics, machine learning, and AI-powered solutions.
+My work focuses on transforming complex datasets into
+reliable business insights and practical recommendations
+through SQL, Python, Power BI and Excel.
 
-I enjoy building dashboards, predictive models, and real-world data projects that help support smarter decision-making.
+📍 Malaysia | Open to relocation
+💼 Open to Data Analyst, BI Analyst and Reporting Analyst roles
 
-<br>
+---
 
-## 💻 Tech & Interests:
-![Data Visualization](https://img.shields.io/badge/Data%20Visualization-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Data Science](https://img.shields.io/badge/Data%20Science-0A66C2?style=for-the-badge&logo=databricks&logoColor=white)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Large Language Model](https://img.shields.io/badge/Large%20Language%20Model-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-008080?style=for-the-badge&logo=googletranslate&logoColor=white)
-![Big Data Analysis](https://img.shields.io/badge/Big%20Data%20Analysis-FFB000?style=for-the-badge&logo=apachehadoop&logoColor=black)
+## Professional Highlights
 
-<br>
+- Analysed 2,957 graduate records across 18 faculties.
+- Developed interactive Power BI dashboards for
+  institutional performance reporting.
+- Automated recurring reporting workflows using
+  Excel, Power Query and Google Apps Script.
+- Built analytics projects covering customer retention,
+  tourism, e-commerce and operational risk.
 
-# 📌 Projects
+---
 
-### 🏠 [Malaysia House Price Market Analysis Dashboard](https://github.com/azlinaaaa/Malaysia-House-Price-Market-Analysis-Dashboard.git?utm_source=chatgpt.com)
+## Featured Analytics Projects
 
-Interactive Power BI dashboard analyzing Malaysia housing market trends, pricing insights, and property patterns.
+### Waze User Retention Intelligence
 
-### 🎓 [UMS Graduate Employability Analytics Dashboard SKPG 2025](https://github.com/azlinaaaa/UMS-Graduate-Employability-Analytics-Dashboard-SKPG-2025.git?utm_source=chatgpt.com)
+Analysed 14,999 user records to identify churn patterns,
+evaluate retention opportunities and design a targeted
+customer intervention experiment.
 
-Graduate employability analytics dashboard designed to support university reporting and decision-making.
+Tools: Python, SQL, Scikit-learn, Excel
 
-### ⚠️ [Predictive Safety Risk Insight Dashboard](https://github.com/azlinaaaa/PREDICTIVE_SAFETY_RISK_INSIGHT_DASHBOARD.git?utm_source=chatgpt.com)
+[View Project](https://github.com/azlinaaaa/Waze_Retention_Intelligence)
 
-Predictive analytics dashboard to identify workplace safety risks, incidents, and hazard patterns.
+### Tourism Data Intelligence
 
-### 🤖 [AI Claim Analysis & Risk Assessment System](https://github.com/azlinaaaa/AI-Powered-Risk-Assessment-and-Claims-Analytics-Platform.git?utm_source=chatgpt.com)
+Analysed 119,390 hotel bookings to investigate
+cancellations, booking behaviour and revenue exposure.
 
-AI-powered platform for claims analytics and risk assessment using predictive insights and business intelligence.
+Tools: Power BI, Python, SQL, Excel, Machine Learning
 
-### 📊 [Graduate Employability Analysis Report 2025](https://github.com/azlinaaaa/Graduate-Employability-Analysis-Report-2025.git?utm_source=chatgpt.com)
+[View Project](https://github.com/azlinaaaa/Tourism-Data-Intelligence-Platform)
 
-Comprehensive graduate employability analysis project focused on reporting, trends, and strategic insights.
+### Graduate Employability Analytics
 
-### 🏡 [House Price Prediction Using Machine Learning](https://github.com/azlinaaaa/House-Price-Prediction-Using-Machine-Learning.git?utm_source=chatgpt.com)
+Developed institutional reporting dashboards to compare
+graduate outcomes across faculties and programmes.
 
-Machine learning project for predicting house prices using regression models and property attributes.
+Tools: Power BI, Excel, Power Query, DAX
 
-### 🌐 [Web Scraping House Attribute Malaysia](https://github.com/azlinaaaa/Web-Scraping-House-Attribute-Malaysia.git?utm_source=chatgpt.com)
+[View Project](https://github.com/azlinaaaa/UMS-Graduate-Employability-Analytics-Dashboard-SKPG-2025)
 
-Automated web scraping project for collecting Malaysian housing data for analytics and machine learning.
+### Workplace Safety Analytics
 
-<br>
+Analysed 4,847 workplace incident records to investigate
+hazards, severity patterns and operational risks.
 
-# 📫 Connect With Me
+Tools: Power BI, DAX, Data Visualisation
 
-* GitHub: [Norazlina GitHub](https://github.com/azlinaaaa?utm_source=chatgpt.com)
-* LinkedIn: [Norazlina Linkedin](https://www.linkedin.com/in/norazlina-mohd/)
+[View Project](https://github.com/azlinaaaa/Safety_Risk_Intelligent_Dashboard)
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL |
+| Business Intelligence | Power BI, DAX, Power Query |
+| Data Analysis | Pandas, NumPy, Excel |
+| Databases | MySQL, SQLite |
+| Machine Learning | Scikit-learn, Random Forest, CatBoost |
+| Automation | Google Apps Script |
+| Development | Git, GitHub, Streamlit |
+
+---
+
+## Professional Certifications
+
+- Google Advanced Data Analytics Professional Certificate
+- Google Business Intelligence Professional Certificate
+- Google Data Analytics Professional Certificate
+- Google Project Management Professional Certificate
+
+---
+
+## Connect With Me
+
+[Portfolio](https://norazlina-mohd-shariff-portfolio.netlify.app/)
+
+[LinkedIn](https://www.linkedin.com/in/norazlina-mohd/)
+
+[GitHub](https://github.com/azlinaaaa)
